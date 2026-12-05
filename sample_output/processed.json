@@ -1,0 +1,22 @@
+{
+  "95fe9f15867f851620d89a850b9a089c4502b05b732778f41b6f4763281a50a4": {
+    "file": "01_架空デザイン_標準.pdf",
+    "processed_at": "2026-12-05 21:00:28",
+    "needs_review": false
+  },
+  "876e2c51cfcdcc315cadfc7f3becad7f66120b6a49a700554b1c85e146967ce6": {
+    "file": "02_ダミー運送_書式違い.pdf",
+    "processed_at": "2026-12-05 21:00:34",
+    "needs_review": false
+  },
+  "dd9e7d3b6f029b891fc46b1db5a3c58af0bf8cad33943abfd1043c3f47ca6741": {
+    "file": "03_テスト食品_税率混在.pdf",
+    "processed_at": "2026-12-05 21:00:43",
+    "needs_review": false
+  },
+  "fb2cfa2dab688ee37c7668db2733402637cf18264d85a06e0b29ed8cbfd76b87": {
+    "file": "04_サンプル設備_崩れ表と備考.pdf",
+    "processed_at": "2026-12-05 21:00:50",
+    "needs_review": true
+  }
+}
