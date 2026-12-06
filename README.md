@@ -5,6 +5,16 @@ AI の答えをそのまま信じず、**足し算が合うか・日付が正し
 
 > **これは「架空の請求書」を使ったデモです。** `sample_invoices/` の4枚は、会社名・住所・電話・口座をすべて架空にして作ったもので、実在の会社や取引とは関係ありません。
 
+**English summary**
+
+A small demo that reads invoice PDFs with an LLM (Claude), writes one CSV row per invoice, and runs rule checks on the result (subtotal + tax = total, dates, missing fields, values that must appear in the PDF text). Rows that fail a check are marked "needs review" with a reason.
+
+![Example output](docs/invoice_output.png)
+
+- Example run: 4 fictional text-based PDFs, 1 of them marked for review. This shows how it behaves; it is not an accuracy figure.
+- Run with: Claude Code CLI (`--backend cli`). The Anthropic API path is in the code but has not been run.
+- Not checked: scanned (image-only) PDFs, real invoice layouts, other models. Rule checks flag selected issues only; a person must still review the output.
+
 ## 何をするか
 
 取り出す項目: 請求元、請求書番号、発行日、支払期限、小計、消費税（8%・10%別）、合計、振込先、明細の行数
